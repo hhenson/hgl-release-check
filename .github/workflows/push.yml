@@ -1,0 +1,9 @@
+name: push-check
+on:
+  push:
+    branches: ["**"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ref=$GITHUB_REF sha=$GITHUB_SHA actor=$GITHUB_ACTOR"
